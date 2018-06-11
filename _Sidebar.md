@@ -2,6 +2,7 @@
 
 * [**Home**](Home)
 * [**Prerequisites**](Prerequisites)
-* [**Project**](Project)
+* [**Projects**](Projects)
 * [**Batches**](Batches)
+* [**Templates**](Templates)
 
