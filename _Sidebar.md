@@ -5,5 +5,5 @@
 * [**Projects**](Projects)
 * [**Batches**](Batches)
 * [**Templates**](Templates)
-* [**Save File Location**](Save_File_Location)
+* [**Save File Location**](Save-File-Location)
 
