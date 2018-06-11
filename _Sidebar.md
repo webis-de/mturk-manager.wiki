@@ -1,3 +1,7 @@
 # Table of Contents
-* [**Test**](Project)
+
+* [**Home**](Home)
+* [**Prerequisites**](Prerequisites)
+* [**Create Project**](Create Project)
+* [**Batches**](Batches)
 
