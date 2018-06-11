@@ -2,6 +2,6 @@
 
 * [**Home**](Home)
 * [**Prerequisites**](Prerequisites)
-* [Create Project](Create Project)
+* [Project](Create Project)
 * [**Batches**](Batches)
 
