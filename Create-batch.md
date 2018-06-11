@@ -1,0 +1,1 @@
+This [blog entry](https://blog.mturk.com/using-csv-files-to-create-multiple-hits-in-the-requester-ui-22a25ec563dc) describes the usage of csv files in the requester user interface of MTurk but it can also be applied to this tool.
