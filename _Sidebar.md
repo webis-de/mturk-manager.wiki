@@ -6,4 +6,5 @@
 * [**Batches**](Batches)
 * [**Templates**](Templates)
 * [**Save File Location**](Save-File-Location)
+* [**Workers**](Workers)
 
