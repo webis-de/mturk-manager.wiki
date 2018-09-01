@@ -27,3 +27,4 @@ This block is disabled by default and can be enabled by setting the 'Number of M
 Additionally, you have to enable the 'Limit Block'-property in the project settings or during the batch creation. This means you are still able to perform batches without the limit block.
 
 You can set the amount of processed assignments for every worker to an arbitrary number. For example, you can reduce the amount to re-enable a worker to work on your HITs.
+To give a worker access to your assignments regardless of the limit set amount of processed assignments to -1.
