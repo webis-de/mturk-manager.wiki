@@ -1,7 +1,7 @@
 # Workers
 
 ## Block Workers
-There are three different ways to prevent workers from working on your HITs:
+There are three **independent** different ways to prevent workers from working on your HITs:
 1. [Global Block](#global-block)
 2. [Project Block](#project-block)
 3. [Limit Block](#limit-block)
