@@ -8,15 +8,15 @@ You can get the HTML template from the [MTurk reference](https://docs.aws.amazon
 &lt;!DOCTYPE html&gt;
 &lt;html&gt;
     &lt;head&gt;
-        &lt;meta http-equiv='Content-Type' content='text/html; charset=UTF-8'/&gt;
-        &lt;script type='text/javascript' src='https://s3.amazonaws.com/mturk-public/externalHIT_v1.js'&gt;&lt;/script&gt;
+        &lt;meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/&gt;
+        &lt;script type="text/javascript" src="https://s3.amazonaws.com/mturk-public/externalHIT_v1.js"&gt;&lt;/script&gt;
     &lt;/head&gt;
     &lt;body&gt;
-        &lt;form name='mturk_form' method='post' id='mturk_form' action='https://www.mturk.com/mturk/externalSubmit'&gt;
-        &lt;input type='hidden' value='' name='assignmentId' id='assignmentId'/&gt;
-        // YOUR CODE GOES HERE
-        &lt;p&gt;&lt;input type='submit' id='submitButton' value='Submit' /&gt;&lt;/p&gt;&lt;/form&gt;
-        &lt;script language='Javascript'&gt;turkSetAssignmentID();&lt;/script&gt;
+        &lt;form name="mturk_form" method="post" id="mturk_form" action="https://www.mturk.com/mturk/externalSubmit"&gt;
+        &lt;input type="hidden" value="" name="assignmentId" id="assignmentId"/&gt;
+        <!-- YOUR CODE GOES HERE -->
+        &lt;p&gt;&lt;input type="submit" id="submitButton" value="Submit" /&gt;&lt;/p&gt;&lt;/form&gt;
+        &lt;script language="Javascript"&gt;turkSetAssignmentID();&lt;/script&gt;
     &lt;/body&gt;
 &lt;/html&gt;
 </pre>
