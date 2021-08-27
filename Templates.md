@@ -48,7 +48,7 @@ The input elements to approve/reject the assignments are injected into the tag c
     &lt;div data-inject_input_forms&gt;&lt;/div&gt;
 &lt;/div&gt;
 &lt;script&gt;
-    var input_text = answer.input1;
+    var input_text = assignment.answer.input1;
     assignment_wrapper.find('.input_text').text(input_text);
 &lt;/script&gt;
 </pre>
